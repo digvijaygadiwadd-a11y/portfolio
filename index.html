@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Digvijay Gadiwadd — Data Analyst</title>
+<meta name="description" content="Data analyst in Pune. I find the root cause, make the decision with data, and measure the result. SQL, Python, Power BI, GenAI.">
+<meta property="og:title" content="Digvijay Gadiwadd — Data Analyst"><meta property="og:description" content="Four projects, each with measured results.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--s:#0e1526;--line:rgba(255,255,255,.09);--fg:#e8ecf6;--mut:#93a0bd;--c1:#38bdf8;--c2:#8b5cf6;--hi:#fbbf24;--e:cubic-bezier(.22,.61,.36,1);--d:'Space Grotesk',system-ui,sans-serif;--b:'DM Sans',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 var(--b);overflow-x:hidden}
+a{color:var(--c1)}:focus-visible{outline:3px solid var(--c1);outline-offset:3px;border-radius:6px}
+.w{max-width:1080px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--c1),var(--c2));z-index:20}
+#glow{position:fixed;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.14),transparent 65%);pointer-events:none;z-index:0;left:0;top:0}
+.aur{position:fixed;inset:0;overflow:hidden;z-index:0;pointer-events:none}
+.aur i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.38;animation:drift 22s ease-in-out infinite alternate}
+.aur i:nth-child(1){width:46vw;height:46vw;background:#1d4ed8;left:-10vw;top:-12vw}
+.aur i:nth-child(2){width:38vw;height:38vw;background:var(--c2);right:-8vw;top:18vh;animation-delay:-8s}
+.aur i:nth-child(3){width:34vw;height:34vw;background:#0891b2;left:30vw;bottom:-16vw;animation-delay:-15s}
+@keyframes drift{to{transform:translate(8vw,6vh) scale(1.18)}}
+header{position:fixed;top:0;left:0;right:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,11,22,.6);border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:60px}
+.logo{font:700 19px var(--d);text-decoration:none;color:var(--fg)}
+nav{display:flex;gap:6px}nav a{color:var(--mut);text-decoration:none;font-size:15px;padding:7px 13px;border-radius:99px;transition:.3s}
+nav a:hover,nav a.on{color:var(--fg);background:rgba(255,255,255,.08)}
+.hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 70px}
+.tag{display:inline-flex;gap:9px;align-items:center;padding:7px 15px;border:1px solid var(--line);border-radius:99px;color:var(--mut);font-size:14px;background:rgba(255,255,255,.04)}
+.tag b{width:8px;height:8px;border-radius:50%;background:#34d399;animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(52,211,153,.6)}100%{box-shadow:0 0 0 10px rgba(52,211,153,0)}}
+h1{font:700 clamp(40px,8vw,84px)/1.04 var(--d);margin:22px 0 8px;letter-spacing:-.02em}
+.g{background:linear-gradient(100deg,var(--c1),var(--c2) 60%,#f472b6);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:flow 6s linear infinite}
+@keyframes flow{to{background-position:200% center}}
+.role{font:500 clamp(22px,4vw,36px) var(--d);min-height:1.4em;color:var(--fg)}
+.role::after{content:"";display:inline-block;width:3px;height:.95em;background:var(--c1);margin-left:5px;vertical-align:-.1em;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lede{max-width:38em;color:var(--mut);font-size:19px;margin:20px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{position:relative;overflow:hidden;display:inline-block;padding:13px 24px;border-radius:12px;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--fg);transition:transform .3s var(--e),box-shadow .3s}
+.btn:hover{transform:translateY(-3px)}
+.btn.p{background:linear-gradient(100deg,var(--c1),var(--c2));color:#06101f;border:0;box-shadow:0 10px 30px -10px rgba(56,189,248,.6)}
+.btn.p::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55),transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn.p:hover::after{transform:translateX(120%)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:44px}
+.chip{padding:8px 15px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:14px;color:var(--mut);animation:bob 5s ease-in-out infinite}
+.chip:nth-child(2){animation-delay:-1.2s}.chip:nth-child(3){animation-delay:-2.4s}.chip:nth-child(4){animation-delay:-3.6s}
+@keyframes bob{50%{transform:translateY(-7px)}}
+section{padding:84px 0}
+h2{font:700 clamp(30px,5vw,48px)/1.1 var(--d);margin:0 0 10px;letter-spacing:-.01em}
+.sub{color:var(--mut);max-width:40em;margin:0 0 38px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.stat{padding:26px;border:1px solid var(--line);border-radius:18px;background:var(--s)}
+.stat b{display:block;font:700 clamp(38px,5vw,54px)/1 var(--d);background:linear-gradient(100deg,var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--mut);font-size:15px}
+.method{border:1px solid var(--line);border-radius:20px;background:var(--s);overflow:hidden}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr)}
+.tabs button{position:relative;padding:18px 8px;font:700 15px var(--b);background:none;border:0;border-bottom:1px solid var(--line);color:var(--mut);cursor:pointer;transition:.3s}
+.tabs button[aria-selected=true]{color:var(--fg)}
+.tabs button::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--c1),var(--c2))}
+.tabs button[aria-selected=true]::after{animation:fill var(--t,7s) linear forwards}
+@keyframes fill{to{width:100%}}
+.panel{padding:30px;font-size:20px;min-height:190px;animation:fade .6s var(--e)}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.panel small{display:block;margin-top:16px;color:var(--mut);font-size:14px}
+mark{background:none;color:var(--hi);font-weight:700}
+.pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}
+.pipe::before{content:"";position:absolute;top:34px;left:8%;height:2px;width:0;background:linear-gradient(90deg,var(--c1),var(--c2));transition:width 1.6s var(--e) .3s}
+.pipe.in::before{width:84%}
+.step{position:relative;padding:62px 20px 22px;border:1px solid var(--line);border-radius:18px;background:var(--s)}
+.step i{position:absolute;top:14px;left:18px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#0b1224;border:2px solid var(--c1);font-style:normal;font-size:18px}
+.step h3{font:700 19px var(--d);margin:0 0 6px}.step p{margin:0;color:var(--mut);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px}
+.card{--mx:50%;--my:50%;position:relative;padding:28px;border-radius:20px;border:1px solid var(--line);background:var(--s);overflow:hidden;transition:transform .4s var(--e),border-color .4s}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx) var(--my),rgba(56,189,248,.16),transparent 60%);opacity:0;transition:opacity .4s}
+.card:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.45)}.card:hover::before{opacity:1}
+.card>*{position:relative}
+.card h3{font:700 25px var(--d);margin:0 0 4px}.k{color:var(--c1);font-size:14px;margin-bottom:14px}
+.card p{margin:0 0 10px;font-size:16px;color:var(--mut)}.card p b{color:var(--fg)}
+.ev{margin:14px 0;padding:12px 14px;border-radius:12px;background:rgba(251,191,36,.07);border:1px solid rgba(251,191,36,.22);color:var(--fg)!important}
+.card .l a{font-weight:700;margin-right:16px;text-decoration:none}.card .l a:hover{text-decoration:underline}
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;margin-bottom:36px;mask:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.mq div{display:flex;gap:14px;width:max-content;animation:mqs 32s linear infinite}.mq:hover div{animation-play-state:paused}
+.mq span{padding:9px 20px;border:1px solid var(--line);border-radius:99px;background:var(--s);white-space:nowrap}
+@keyframes mqs{to{transform:translateX(-50%)}}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.grid4>div{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--s)}
+.grid4 h3{font:700 18px var(--d);margin:0 0 8px}.grid4 p{margin:0;color:var(--mut);font-size:15px}
+.tl{position:relative;padding-left:30px;border-left:2px solid var(--line)}
+.tl>div{position:relative;margin-bottom:30px}
+.tl>div::before{content:"";position:absolute;left:-39px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--c1);box-shadow:0 0 0 5px rgba(56,189,248,.2)}
+.tl h3{font:700 20px var(--d);margin:0}.tl .d{color:var(--c1);font-size:14px}.tl p{margin:4px 0 0;color:var(--mut)}
+.end{text-align:center;padding:90px 20px;border:1px solid var(--line);border-radius:28px;background:radial-gradient(600px circle at 50% 0,rgba(139,92,246,.22),transparent 70%),var(--s)}
+.end .cta{justify-content:center}
+footer{padding:36px 0;text-align:center;color:var(--mut);font-size:14px;position:relative;z-index:1}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s var(--e),transform .9s var(--e);transition-delay:calc(var(--i,0)*110ms)}
+.rv.in{opacity:1;transform:none}
+@media(max-width:760px){nav{display:none}.tabs{grid-template-columns:repeat(2,1fr)}.pipe{grid-template-columns:1fr 1fr}.pipe::before{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}#glow{display:none}}
+</style></head><body>
+<div id="prog"></div><div id="glow"></div><div class="aur"><i></i><i></i><i></i></div>
+<header><div class="w"><a class="logo" href="#top">Digvijay<span class="g">.</span></a>
+<nav aria-label="Sections"><a href="#numbers">Impact</a><a href="#how">Method</a><a href="#projects">Projects</a><a href="#skills">Toolkit</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="w hero"><div>
+<span class="tag rv"><b></b>Open to data analyst roles · Pune, India</span>
+<h1 class="rv" style="--i:1">Hi, I’m <span class="g">Digvijay</span>.</h1>
+<div class="role rv" style="--i:2" id="role" aria-live="off"></div>
+<p class="lede rv" style="--i:3">I find the root cause of a business problem, make the decision with data, and measure whether it worked. Four years of trading my own money taught me to decide under risk.</p>
+<div class="cta rv" style="--i:4"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="chips rv" style="--i:5"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Power BI</span><span class="chip">GenAI</span></div>
+</div></div>
+
+<section id="numbers"><div class="w">
+<h2 class="rv">The evidence, in numbers</h2><p class="sub rv" style="--i:1">All from my projects, on sample or synthetic data. They show method and decision logic, not company savings.</p>
+<div class="stats">
+<div class="stat rv"><b data-to="4">0</b><span>projects, each with a written case study</span></div>
+<div class="stat rv" style="--i:1"><b data-to="32">0</b><span>automated tests passing across three apps</span></div>
+<div class="stat rv" style="--i:2"><b data-to="25">0</b><span>PostgreSQL queries on the bookstore data</span></div>
+<div class="stat rv" style="--i:3"><b data-to="67.2" data-dec="1" data-suf="%">0</b><span>of revenue from repeat buyers (95% CI 60.9–73.3)</span></div>
+</div></div></section>
+
+<section id="how"><div class="w">
+<h2 class="rv">How I think: a real example</h2><p class="sub rv" style="--i:1">The Bookstore analysis, step by step. It plays on its own, or click a step.</p>
+<div class="method rv"><div class="tabs" role="tablist" aria-label="Example steps"></div><div class="panel" id="panel" role="tabpanel"></div></div>
+<div class="pipe rv" id="pipe" style="margin-top:40px">
+<div class="step"><i>🔍</i><h3>Diagnose</h3><p>Root cause first, not the chart.</p></div>
+<div class="step"><i>⚙️</i><h3>Compute</h3><p>Rules calculate. AI explains.</p></div>
+<div class="step"><i>📏</i><h3>Measure</h3><p>Numbers I can reproduce.</p></div>
+<div class="step"><i>🧾</i><h3>State limits</h3><p>Say what is still unproven.</p></div></div>
+</div></section>
+
+<section id="projects"><div class="w">
+<h2 class="rv">Four projects, one idea</h2><p class="sub rv" style="--i:1">Each replaces a scattered workflow with one place to work, and each has a case study.</p>
+<div class="cards">
+<article class="card rv"><h3>NexusAI 2.0</h3><div class="k">Upload data, get answers</div>
+<p><b>Problem:</b> data work is spread across tools, and AI-written SQL can’t be trusted.</p><p><b>Built:</b> one platform for profiling, KPIs, problem detection, forecasts and validated plain-English SQL.</p>
+<p class="ev"><mark>18 tests</mark> pass. Found a 144.2% churn spike and a $975,000 budget overrun on sample data, and fixed a gap in my own SQL validator.</p>
+<div class="l"><a href="https://github.com/digvijaygadiwadd-a11y/NexusAI-2.0">Code</a><a href="https://github.com/digvijaygadiwadd-a11y/NexusAI-2.0/blob/main/CASE_STUDY.md">Case study</a></div></article>
+<article class="card rv" style="--i:1"><h3>AI Stock Agent</h3><div class="k">All investor data, one brief</div>
+<p><b>Problem:</b> signals live in separate tools and are never cross-checked.</p><p><b>Built:</b> five analysis engines plus a rule-based layer that flags conflicting signals.</p>
+<p class="ev"><mark>9 tests</mark> pass. Flagged conflicts in 6 of 18 briefs. Synthetic data, no return claims.</p>
+<div class="l"><a href="https://github.com/digvijaygadiwadd-a11y/AI-Stock-Agent">Code</a><a href="https://github.com/digvijaygadiwadd-a11y/AI-Stock-Agent/blob/main/CASE_STUDY.md">Case study</a></div></article>
+<article class="card rv"><h3>JobPulse</h3><div class="k">Job search in one workspace</div>
+<p><b>Problem:</b> keyword search ranks by title, not fit, and applications are repeated work.</p><p><b>Built:</b> a 0–100 fit score with matched and missing skills, alerts, a tracker and cover letters.</p>
+<p class="ev"><mark>5 tests</mark> pass. On 12 labelled postings, fit roles averaged 84.3 and non-fit 28.2.</p>
+<div class="l"><a href="https://github.com/digvijaygadiwadd-a11y/jobpulse">Code</a><a href="https://github.com/digvijaygadiwadd-a11y/jobpulse/blob/main/CASE_STUDY.md">Case study</a></div></article>
+<article class="card rv" style="--i:1"><h3>Bookstore Analysis</h3><div class="k">From orders to decisions</div>
+<p><b>Problem:</b> where does revenue come from, and what stock is dead?</p><p><b>Built:</b> 25 SQL queries, statistical tests, charts, a BI-ready model and an A/B design.</p>
+<p class="ev"><mark>36.9%</mark> of inventory value is dead stock, and repeat buyers drive 67.2% of revenue.</p>
+<div class="l"><a href="https://github.com/digvijaygadiwadd-a11y/bookstore-sales-analysis-postgresql">Code</a><a href="https://github.com/digvijaygadiwadd-a11y/bookstore-sales-analysis-postgresql/blob/main/CASE_STUDY.md">Case study</a></div></article>
+</div></div></section>
+
+<section id="skills"><div class="w">
+<h2 class="rv">Toolkit</h2><p class="sub rv" style="--i:1">What I use, grouped by the job it does.</p>
+<div class="mq rv" aria-hidden="true"><div id="mq"></div></div>
+<div class="grid4">
+<div class="rv"><h3>Analysis &amp; statistics</h3><p>Python (Pandas, NumPy, SciPy), SQL, Excel, hypothesis testing, confidence intervals, A/B test design</p></div>
+<div class="rv" style="--i:1"><h3>Visualisation &amp; BI</h3><p>Power BI, Tableau, Matplotlib, data storytelling</p></div>
+<div class="rv" style="--i:2"><h3>Data</h3><p>PostgreSQL, SQLite, CSV and JSON pipelines</p></div>
+<div class="rv" style="--i:3"><h3>Applied AI</h3><p>AI agent building, LLM integration, prompt engineering, LangChain, LangGraph, RAG. Machine learning and deep learning (BITSoM coursework)</p></div>
+</div></div></section>
+
+<section id="about"><div class="w">
+<h2 class="rv">Background</h2><p class="sub rv" style="--i:1">Where the risk-based thinking and the technical foundation come from.</p>
+<div class="tl">
+<div class="rv"><span class="d">2022 – 2026</span><h3>Independent trader</h3><p>Equities, F&amp;O, commodities and crypto. Built and followed a risk framework with position sizing, stop-loss limits and capital allocation rules.</p></div>
+<div class="rv"><span class="d">Certification</span><h3>Business Analytics with Gen &amp; Agentic AI</h3><p>BITSoM (BITS School of Management). 46 live sessions across business problem framing, statistics and A/B testing, regression, Tableau, data architecture, Python, machine learning, neural networks, LLMs and intelligent agents. Also NISM Series VIII, Equity Derivatives.</p></div>
+<div class="rv"><span class="d">2022</span><h3>B.Tech, Civil Engineering</h3><p>Shivaji University, Maharashtra.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="w"><div class="end rv">
+<h2>Have a data problem to solve?</h2><p class="sub" style="margin:0 auto 28px">I’m looking for data and business analyst roles, especially with analytics and GenAI.</p>
+<div class="cta"><a class="btn p" href="mailto:digvijaygadiwadd@gmail.com">digvijaygadiwadd@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/digvijay-gadiwadd-9180b5213">LinkedIn</a><a class="btn" href="https://github.com/digvijaygadiwadd-a11y">GitHub</a></div>
+</div></div></section>
+</main>
+<footer>© 2026 Digvijay Gadiwadd · Pune, India</footer>
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(s){return document.querySelector(s)};
+/* scroll progress + active nav */
+var prog=$('#prog'),links=[].slice.call(document.querySelectorAll('nav a')),secs=links.map(function(a){return $(a.getAttribute('href'))});
+addEventListener('scroll',function(){var h=document.documentElement;prog.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+var y=scrollY+120,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i});links.forEach(function(a,i){a.classList.toggle('on',i==cur)})},{passive:true});
+/* cursor glow + card spotlight */
+var gl=$('#glow');addEventListener('pointermove',function(e){gl.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)'},{passive:true});
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')})});
+/* typing headline */
+var roles=['Data Analyst','Root-cause hunter','SQL and Python storyteller','Builder of GenAI analytics tools'],el=$('#role'),ri=0,ci=0,del=false;
+function type(){var t=roles[ri];if(rm){el.textContent=t;return}
+el.textContent=t.slice(0,ci+=del?-1:1);var wait=del?35:70;
+if(!del&&ci==t.length){del=true;wait=1500}else if(del&&ci==0){del=false;ri=(ri+1)%roles.length;wait=350}setTimeout(type,wait)}type();
+/* reveal + count-up */
+function count(b){var to=+b.dataset.to,dec=+b.dataset.dec||0,suf=b.dataset.suf||'';if(rm){b.textContent=to.toFixed(dec)+suf;return}
+var t0=performance.now();(function f(n){var p=Math.min((n-t0)/1400,1),v=to*(1-Math.pow(1-p,3));b.textContent=v.toFixed(dec)+suf;if(p<1)requestAnimationFrame(f)})(t0)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');
+e.target.querySelectorAll('[data-to]').forEach(count);io.unobserve(e.target)})},{threshold:.18});
+document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});
+/* method strip: auto-plays, click to jump, pauses on hover */
+var S=[['Problem','A bookstore owner doesn’t know where revenue comes from or which stock is wasted.','Bookstore Sales Analysis, sample dataset of 500 orders.'],
+['Root cause','Repeat buyers are 45.3% of customers but <mark>67.2% of revenue</mark>, and their orders are no bigger (p = 0.65). Frequency, not basket size, drives the revenue.','Welch t-test and bootstrap confidence interval.'],
+['Decision','Invest in reorder reminders and loyalty, not upselling. Stop reordering the 183 titles that never sold.','Every decision follows from a finding.'],
+['Evidence','Never-sold titles tie up <mark>36.9% of inventory value</mark>. A proper A/B test needs 1,566 customers per arm, more than this store has, so I designed it and did not over-read it.','The honest limit is part of the result.']];
+var tabs=$('.tabs'),panel=$('#panel'),cur=0,timer,T=7000;tabs.style.setProperty('--t',T+'ms');
+S.forEach(function(s,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=s[0];b.onclick=function(){show(i,true)};tabs.appendChild(b)});
+function show(i,user){cur=i;[].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j==i);b.style.animation='none';void b.offsetWidth;b.style.animation=''});
+panel.style.animation='none';void panel.offsetWidth;panel.style.animation='';panel.innerHTML=S[i][1]+'<small>'+S[i][2]+'</small>';clearTimeout(timer);if(!rm)timer=setTimeout(function(){show((cur+1)%S.length)},T)}
+show(0);var m=$('.method');m.addEventListener('mouseenter',function(){clearTimeout(timer)});m.addEventListener('mouseleave',function(){if(!rm)timer=setTimeout(function(){show((cur+1)%S.length)},T)});
+/* toolkit marquee */
+var tools=['Python','SQL','Excel','Power BI','Tableau','PostgreSQL','Machine Learning','Deep Learning','AI Agents','Pandas','NumPy','SciPy','SQLite','Matplotlib','A/B testing','Hypothesis testing','LangChain','RAG','TypeScript','Node.js','React','Git'],h='';
+tools.concat(tools).forEach(function(t){h+='<span>'+t+'</span>'});$('#mq').innerHTML=h;
+})();
+</script></body></html>
