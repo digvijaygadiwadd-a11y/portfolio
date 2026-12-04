@@ -107,7 +107,7 @@ footer{padding:36px 0;text-align:center;color:var(--mut);font-size:14px;position
 <div class="role rv" style="--i:2" id="role" aria-live="off"></div>
 <p class="lede rv" style="--i:3">I find the root cause of a business problem, make the decision with data, and measure whether it worked. Four years of trading my own money taught me to decide under risk.</p>
 <div class="cta rv" style="--i:4"><a class="btn p" href="#projects">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
-<div class="chips rv" style="--i:5"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Power BI</span><span class="chip">GenAI</span></div>
+<div class="chips rv" style="--i:5"><span class="chip">SQL</span><span class="chip">Python</span><span class="chip">Advanced Excel</span><span class="chip">Power BI</span><span class="chip">GenAI</span></div>
 </div></div>
 
 <section id="numbers"><div class="w">
@@ -154,7 +154,7 @@ footer{padding:36px 0;text-align:center;color:var(--mut);font-size:14px;position
 <h2 class="rv">Toolkit</h2><p class="sub rv" style="--i:1">What I use, grouped by the job it does.</p>
 <div class="mq rv" aria-hidden="true"><div id="mq"></div></div>
 <div class="grid4">
-<div class="rv"><h3>Analysis &amp; statistics</h3><p>Python (Pandas, NumPy, SciPy), SQL, Excel, hypothesis testing, confidence intervals, A/B test design</p></div>
+<div class="rv"><h3>Analysis &amp; statistics</h3><p>Python (Pandas, NumPy, SciPy), SQL, Advanced Excel, hypothesis testing, confidence intervals, A/B test design</p></div>
 <div class="rv" style="--i:1"><h3>Visualisation &amp; BI</h3><p>Power BI, Tableau, Matplotlib, data storytelling</p></div>
 <div class="rv" style="--i:2"><h3>Data</h3><p>PostgreSQL, SQLite, CSV and JSON pipelines</p></div>
 <div class="rv" style="--i:3"><h3>Applied AI</h3><p>AI agent building, LLM integration, prompt engineering, LangChain, LangGraph, RAG. Machine learning and deep learning (BITSoM coursework)</p></div>
@@ -206,7 +206,7 @@ function show(i,user){cur=i;[].forEach.call(tabs.children,function(b,j){b.setAtt
 panel.style.animation='none';void panel.offsetWidth;panel.style.animation='';panel.innerHTML=S[i][1]+'<small>'+S[i][2]+'</small>';clearTimeout(timer);if(!rm)timer=setTimeout(function(){show((cur+1)%S.length)},T)}
 show(0);var m=$('.method');m.addEventListener('mouseenter',function(){clearTimeout(timer)});m.addEventListener('mouseleave',function(){if(!rm)timer=setTimeout(function(){show((cur+1)%S.length)},T)});
 /* toolkit marquee */
-var tools=['Python','SQL','Excel','Power BI','Tableau','PostgreSQL','Machine Learning','Deep Learning','AI Agents','Pandas','NumPy','SciPy','SQLite','Matplotlib','A/B testing','Hypothesis testing','LangChain','RAG','TypeScript','Node.js','React','Git'],h='';
+var tools=['Python','SQL','Advanced Excel','Power BI','Tableau','PostgreSQL','Machine Learning','Deep Learning','AI Agents','Pandas','NumPy','SciPy','SQLite','Matplotlib','A/B testing','Hypothesis testing','LangChain','RAG','TypeScript','Node.js','React','Git'],h='';
 tools.concat(tools).forEach(function(t){h+='<span>'+t+'</span>'});$('#mq').innerHTML=h;
 })();
 </script></body></html>
